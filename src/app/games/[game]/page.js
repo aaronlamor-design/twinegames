@@ -11,7 +11,6 @@ export default async function Home({ params }) {
   const gameDir = path.join(publicDir, 'games')
   const files = glob(`${game}/*.html`, { cwd: gameDir })
   for await (const entry of files) {
-    console.log(entry)
     const webPath = entry.replace(/\\/g, '/');
     link=`/games/${webPath}`;
     break;
