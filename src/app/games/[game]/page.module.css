@@ -1,0 +1,14 @@
+.gameCanvas {
+    height: 100vh;
+    border: none;
+    background-color: #000;
+    width: 100%;
+}
+
+.gameFrame{
+    padding: 10px 0 5px 0;
+}
+
+.page{
+    background-color: var(--background-color);
+}
