@@ -1,26 +1,14 @@
-:root{
-    --canvas-width: 99vw
+.gameCanvas {
+    height: 100vh;
+    border: none;
+    background-color: #000;
+    width: 100%;
+}
+
+.gameFrame{
+    padding: 10px 0 5px 0;
 }
 
 .page{
-    justify-self: center;
-    min-width: var(--canvas-width);
-    background-color: var(--backgroun-color2);
-}
-
-.content {
-    padding: .2rem;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    background-color: var(--backgroun-color2);
-    color: #fff;
-}
-
-.gameCanvas {
-  width: var(--canvas-width);
-  max-width: var(--canvas-width);
-  height: 51.8rem;
-  border: none;
-  background-color: #000;
+    background-color: var(--background-color);
 }

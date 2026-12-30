@@ -1,39 +1,9 @@
 :root{
-  --background-color: #FFFFFA;
-  --backgroun-color2: #BDD9BF;
-  --font-color: #000000;
-  --width: 100%;
-  --max-width: 1000px;
+  --background-color: #BDD9BF;
 }
 
-p{
-  line-height: 1.5;
-}
-
-body{
-  display: block;
-  background-color: var(--background-color);
-}
-
-footer {
-  border-top: 0.125em solid var(--font-color);
-  background-color: var(--backgroun-color2);
-}
-
-footer p {
-  font-size: 0.8125em;
-  padding: 0;
-  margin: 0;
-  text-align: center;
-}
-
-nav{
-  border-bottom: 0.125em solid var(--font-color);
-  background-color: var(--backgroun-color2);
-}
-
-h1 {
-  font-size: 1.5em;
+#nav{
+  border-bottom: 0.125em solid black;
 }
 
 #navList{
@@ -44,12 +14,25 @@ h1 {
   margin: 0;
 }
 
-#wrapper{
-  margin: auto;
+footer {
+  border-top: 0.125em solid black;
 }
 
-#nav, #footer {
-  justify-self: center;
-  width: var(--width);
-  max-width: var(--max-width);
+footer p {
+  font-size: 0.8125em;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+}
+
+h1, p, ul{
+  padding-bottom: 10px;
+  margin: 0;
+}
+
+@media (min-width: 768px){
+  body{
+    background-color: white;
+    font-size: 1.25rem;
+  }
 }
